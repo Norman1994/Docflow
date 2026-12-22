@@ -10,8 +10,8 @@ namespace Application.DTOs
         Guid Id,
         string Type,
         string Payload,
-        string PublisherId,
+        string? PublisherId,
         long LockedVersion,
-        DateTime LockedUntil,
+        DateTime? LockedUntil,
         int RetryCount);
 }

@@ -3,31 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Docflow\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Migrations\\20261222114315_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DbAccess\\Migrations\\20261222114315_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{45226C9A-3E60-4E2E-ACB7-4D9D954E942F}|DbAccess\\DbAccess.csproj|c:\\users\\user\\desktop\\docflow\\dbaccess\\repos\\outboxrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45226C9A-3E60-4E2E-ACB7-4D9D954E942F}|DbAccess\\DbAccess.csproj|solutionrelative:dbaccess\\repos\\outboxrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9093FD1-ABA9-470D-8F26-2E902940CC20}|Application\\Application.csproj|c:\\users\\user\\desktop\\docflow\\application\\dtos\\outboxmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9093FD1-ABA9-470D-8F26-2E902940CC20}|Application\\Application.csproj|solutionrelative:application\\dtos\\outboxmessagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{45226C9A-3E60-4E2E-ACB7-4D9D954E942F}|DbAccess\\DbAccess.csproj|c:\\users\\user\\desktop\\docflow\\dbaccess\\entities\\outboxmessageentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{45226C9A-3E60-4E2E-ACB7-4D9D954E942F}|DbAccess\\DbAccess.csproj|solutionrelative:dbaccess\\entities\\outboxmessageentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45226C9A-3E60-4E2E-ACB7-4D9D954E942F}|DbAccess\\DbAccess.csproj|c:\\users\\user\\desktop\\docflow\\dbaccess\\entities\\documententity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45226C9A-3E60-4E2E-ACB7-4D9D954E942F}|DbAccess\\DbAccess.csproj|solutionrelative:dbaccess\\entities\\documententity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D9093FD1-ABA9-470D-8F26-2E902940CC20}|Application\\Application.csproj|c:\\users\\user\\desktop\\docflow\\application\\interfaces\\ioutboxrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9093FD1-ABA9-470D-8F26-2E902940CC20}|Application\\Application.csproj|solutionrelative:application\\interfaces\\ioutboxrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2ABB751C-AB5A-4E24-B723-05EA4373270D}|WebApi\\4 WebApi.csproj|c:\\users\\user\\desktop\\docflow\\webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{2ABB751C-AB5A-4E24-B723-05EA4373270D}|WebApi\\4 WebApi.csproj|solutionrelative:webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Roaming\\Microsoft\\UserSecrets\\06b44ebb-f73b-4764-b24e-c4a158b6059c\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45226C9A-3E60-4E2E-ACB7-4D9D954E942F}|DbAccess\\DbAccess.csproj|c:\\users\\user\\desktop\\docflow\\dbaccess\\implementation\\docflowdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45226C9A-3E60-4E2E-ACB7-4D9D954E942F}|DbAccess\\DbAccess.csproj|solutionrelative:dbaccess\\implementation\\docflowdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Migrations\\20261222112655_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DbAccess\\Migrations\\20261222112655_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{45226C9A-3E60-4E2E-ACB7-4D9D954E942F}|DbAccess\\DbAccess.csproj|c:\\users\\user\\desktop\\docflow\\dbaccess\\migrations\\20261222114315_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45226C9A-3E60-4E2E-ACB7-4D9D954E942F}|DbAccess\\DbAccess.csproj|solutionrelative:dbaccess\\migrations\\20261222114315_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -37,97 +30,71 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "20261222114315_init.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Migrations\\20261222114315_init.cs",
-              "RelativeDocumentMoniker": "DbAccess\\Migrations\\20261222114315_init.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Migrations\\20261222114315_init.cs",
-              "RelativeToolTip": "DbAccess\\Migrations\\20261222114315_init.cs",
-              "ViewState": "AgIAAF4AAAAAAAAAAAAgwGgAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T11:43:15.584Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "OutboxMessageEntity.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Entities\\OutboxMessageEntity.cs",
-              "RelativeDocumentMoniker": "DbAccess\\Entities\\OutboxMessageEntity.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Entities\\OutboxMessageEntity.cs",
-              "RelativeToolTip": "DbAccess\\Entities\\OutboxMessageEntity.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAACwAAAAgAAAAAAAAAA==",
+              "Title": "OutboxMessageDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Docflow\\Application\\DTOs\\OutboxMessageDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\OutboxMessageDto.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Docflow\\Application\\DTOs\\OutboxMessageDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\OutboxMessageDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T11:40:54.219Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "secrets.json",
-              "DocumentMoniker": "C:\\Users\\User\\AppData\\Roaming\\Microsoft\\UserSecrets\\06b44ebb-f73b-4764-b24e-c4a158b6059c\\secrets.json",
-              "RelativeDocumentMoniker": "..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\06b44ebb-f73b-4764-b24e-c4a158b6059c\\secrets.json",
-              "ToolTip": "C:\\Users\\User\\AppData\\Roaming\\Microsoft\\UserSecrets\\06b44ebb-f73b-4764-b24e-c4a158b6059c\\secrets.json",
-              "RelativeToolTip": "..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\06b44ebb-f73b-4764-b24e-c4a158b6059c\\secrets.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-22T11:31:24.939Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Docflow\\WebApi\\appsettings.json",
-              "RelativeDocumentMoniker": "WebApi\\appsettings.json",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Docflow\\WebApi\\appsettings.json",
-              "RelativeToolTip": "WebApi\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-22T11:30:28.274Z",
+              "WhenOpened": "2026-12-22T13:48:46.635Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "DocumentEntity.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Entities\\DocumentEntity.cs",
-              "RelativeDocumentMoniker": "DbAccess\\Entities\\DocumentEntity.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Entities\\DocumentEntity.cs",
-              "RelativeToolTip": "DbAccess\\Entities\\DocumentEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Title": "OutboxMessageEntity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Entities\\OutboxMessageEntity.cs",
+              "RelativeDocumentMoniker": "DbAccess\\Entities\\OutboxMessageEntity.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Entities\\OutboxMessageEntity.cs",
+              "RelativeToolTip": "DbAccess\\Entities\\OutboxMessageEntity.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB0AAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T11:27:57.858Z",
+              "WhenOpened": "2026-12-22T13:51:17.535Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "DocflowDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Implementation\\DocflowDbContext.cs",
-              "RelativeDocumentMoniker": "DbAccess\\Implementation\\DocflowDbContext.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Implementation\\DocflowDbContext.cs",
-              "RelativeToolTip": "DbAccess\\Implementation\\DocflowDbContext.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "OutboxRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Repos\\OutboxRepository.cs",
+              "RelativeDocumentMoniker": "DbAccess\\Repos\\OutboxRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Repos\\OutboxRepository.cs",
+              "RelativeToolTip": "DbAccess\\Repos\\OutboxRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T11:27:26.768Z",
+              "WhenOpened": "2026-12-22T13:40:35.173Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "20261222112655_init.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Migrations\\20261222112655_init.cs",
-              "RelativeDocumentMoniker": "DbAccess\\Migrations\\20261222112655_init.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Migrations\\20261222112655_init.cs",
-              "RelativeToolTip": "DbAccess\\Migrations\\20261222112655_init.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "IOutboxRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Docflow\\Application\\Interfaces\\IOutboxRepository.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IOutboxRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Docflow\\Application\\Interfaces\\IOutboxRepository.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IOutboxRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T11:26:55.509Z",
+              "WhenOpened": "2026-12-22T13:40:29.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20261222114315_init.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Migrations\\20261222114315_init.cs",
+              "RelativeDocumentMoniker": "DbAccess\\Migrations\\20261222114315_init.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Docflow\\DbAccess\\Migrations\\20261222114315_init.cs",
+              "RelativeToolTip": "DbAccess\\Migrations\\20261222114315_init.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAgwGoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T11:43:15.584Z",
               "EditorCaption": ""
             }
           ]

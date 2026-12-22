@@ -1,6 +1,7 @@
 ﻿using Application.DTOs;
 using Application.Interfaces;
 using DbAccess.Implementation;
+using Microsoft.EntityFrameworkCore;
 
 namespace DbAccess.Repos
 {
@@ -9,13 +10,22 @@ namespace DbAccess.Repos
         private readonly DocflowDbContext _docflowDbContext;
 
         public OutboxRepository(DocflowDbContext docflowDbContext)
-        {
+        {  
             _docflowDbContext = docflowDbContext;
         }
 
-        public Task<IEnumerable<OutboxMessageDto>> ClaimOutboxMessages(int batchSize, string publisherId, int leaseDuration)
+        public async Task<IEnumerable<OutboxMessageDto>> ClaimOutboxMessages(int batchSize, string publisherId, int leaseDuration)
         {
-            throw new NotImplementedException();
+            var messages = await _docflowDbContext.OutboxMessages
+                .FromSqlInterpolated($@"
+                    SELECT * FROM docflow.claim_outbox_messages(
+                        {batchSize},
+                        {publisherId},
+                        {leaseDuration}
+                        )
+                ").ToListAsync();
+
+            return messages.Select(x => new OutboxMessageDto(x.Id, x.Type, x.Payload, x.PublisherId, x.LockedVersion, x.LockedUntil, x.RetryCount));
         }
 
         public Task MarkAsPublished(IEnumerable<OutboxMessageDto> sendesMessages, int lockedVersion)
