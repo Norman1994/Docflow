@@ -1,0 +1,131 @@
+D:\Docflow\WebApi\bin\Debug\net6.0\appsettings.Development.json
+D:\Docflow\WebApi\bin\Debug\net6.0\appsettings.json
+D:\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.staticwebassets.runtime.json
+D:\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.staticwebassets.endpoints.json
+D:\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.exe
+D:\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.deps.json
+D:\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.runtimeconfig.json
+D:\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.runtimeconfig.dev.json
+D:\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.pdb
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Binder.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Logging.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Npgsql.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\System.Collections.Immutable.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Application.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\DbAccess.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Domain.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\DbAccess.pdb
+D:\Docflow\WebApi\bin\Debug\net6.0\Application.pdb
+D:\Docflow\WebApi\bin\Debug\net6.0\Domain.pdb
+D:\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.csproj.AssemblyReference.cache
+D:\Docflow\WebApi\obj\Debug\net6.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+D:\Docflow\WebApi\obj\Debug\net6.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+D:\Docflow\WebApi\obj\Debug\net6.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+D:\Docflow\WebApi\obj\Debug\net6.0\HotReload\browser-tools-key.public.json
+D:\Docflow\WebApi\obj\Debug\net6.0\HotReload\browser-tools-key.private.json
+D:\Docflow\WebApi\obj\Debug\net6.0\rpswa.dswa.cache.json
+D:\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.GeneratedMSBuildEditorConfig.editorconfig
+D:\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.AssemblyInfoInputs.cache
+D:\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.AssemblyInfo.cs
+D:\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.csproj.CoreCompileInputs.cache
+D:\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.MvcApplicationPartsAssemblyInfo.cs
+D:\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.MvcApplicationPartsAssemblyInfo.cache
+D:\Docflow\WebApi\obj\Debug\net6.0\rjimswa.dswa.cache.json
+D:\Docflow\WebApi\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+D:\Docflow\WebApi\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+D:\Docflow\WebApi\obj\Debug\net6.0\jsmodules\jsmodules.build.manifest.json
+D:\Docflow\WebApi\obj\Debug\net6.0\scopedcss\scopedcss.cache
+D:\Docflow\WebApi\obj\Debug\net6.0\scopedcss\bundle\4 WebApi.styles.css
+D:\Docflow\WebApi\obj\Debug\net6.0\staticwebassets.build.json
+D:\Docflow\WebApi\obj\Debug\net6.0\staticwebassets.build.json.cache
+D:\Docflow\WebApi\obj\Debug\net6.0\staticwebassets.development.json
+D:\Docflow\WebApi\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+D:\Docflow\WebApi\obj\Debug\net6.0\swae.build.ex.cache
+D:\Docflow\WebApi\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+D:\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.csproj.Up2Date
+D:\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.dll
+D:\Docflow\WebApi\obj\Debug\net6.0\refint\4 WebApi.dll
+D:\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.pdb
+D:\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.genruntimeconfig.cache
+D:\Docflow\WebApi\obj\Debug\net6.0\ref\4 WebApi.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Humanizer.dll
+D:\Docflow\WebApi\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\appsettings.json
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.staticwebassets.runtime.json
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.staticwebassets.endpoints.json
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.exe
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.deps.json
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.runtimeconfig.json
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\4 WebApi.pdb
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Humanizer.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Logging.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Npgsql.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\System.Collections.Immutable.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Application.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\DbAccess.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Domain.dll
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\DbAccess.pdb
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Application.pdb
+C:\Users\User\Desktop\Docflow\WebApi\bin\Debug\net6.0\Domain.pdb
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\rpswa.dswa.cache.json
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.AssemblyInfo.cs
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\rjimswa.dswa.cache.json
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\scopedcss\bundle\4 WebApi.styles.css
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\staticwebassets.build.json.cache
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.csproj.Up2Date
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.dll
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\refint\4 WebApi.dll
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.pdb
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\4 WebApi.genruntimeconfig.cache
+C:\Users\User\Desktop\Docflow\WebApi\obj\Debug\net6.0\ref\4 WebApi.dll
